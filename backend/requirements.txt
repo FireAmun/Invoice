@@ -1,0 +1,25 @@
+# FastAPI and core
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.6
+
+# Database
+sqlalchemy>=2.0.25
+
+# Authentication
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+
+# Validation
+pydantic>=2.5.3
+pydantic-settings>=2.1.0
+email-validator>=2.1.0
+
+# PDF Generation (Sprint 2)
+# weasyprint>=60.1
+# jinja2>=3.1.3
+
+# OCR (Sprint 5 - Optional)
+# easyocr>=1.7.1
+# pillow>=10.2.0
+# pymupdf>=1.23.8

@@ -1,0 +1,126 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base styles */
+@layer base {
+  html {
+    @apply antialiased;
+  }
+  
+  body {
+    @apply bg-gray-50 text-gray-900 dark:bg-gray-900 dark:text-gray-100;
+  }
+  
+  /* Tabular numbers for financial data */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Component styles */
+@layer components {
+  /* Form inputs */
+  .input {
+    @apply block w-full rounded-md border border-gray-300 dark:border-gray-600 px-3 py-2 text-sm 
+           placeholder-gray-400 dark:placeholder-gray-500 shadow-sm
+           bg-white dark:bg-gray-800 dark:text-gray-100
+           focus:border-primary-500 focus:outline-none focus:ring-1 focus:ring-primary-500
+           disabled:bg-gray-50 dark:disabled:bg-gray-700 disabled:text-gray-500;
+  }
+  
+  .input-error {
+    @apply border-error-500 focus:border-error-500 focus:ring-error-500;
+  }
+  
+  /* Labels */
+  .label {
+    @apply block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1;
+  }
+  
+  /* Buttons */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-md px-4 py-2 
+           text-sm font-medium transition-colors
+           focus:outline-none focus:ring-2 focus:ring-offset-2 dark:focus:ring-offset-gray-900
+           disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  
+  .btn-primary {
+    @apply btn bg-primary-600 text-white 
+           hover:bg-primary-700 
+           focus:ring-primary-500;
+  }
+  
+  .btn-secondary {
+    @apply btn bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-200 border border-gray-300 dark:border-gray-600
+           hover:bg-gray-50 dark:hover:bg-gray-700
+           focus:ring-primary-500;
+  }
+  
+  .btn-danger {
+    @apply btn bg-error-600 text-white
+           hover:bg-error-700
+           focus:ring-error-500;
+  }
+  
+  .btn-ghost {
+    @apply btn bg-transparent text-gray-600 dark:text-gray-300
+           hover:bg-gray-100 dark:hover:bg-gray-700
+           focus:ring-gray-500;
+  }
+  
+  /* Cards */
+  .card {
+    @apply bg-white dark:bg-gray-800 rounded-lg border border-gray-200 dark:border-gray-700 shadow-sm;
+  }
+  
+  /* Status badges */
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+  
+  .badge-draft {
+    @apply badge bg-gray-100 text-gray-700;
+  }
+  
+  .badge-sent {
+    @apply badge bg-blue-100 text-blue-700;
+  }
+  
+  .badge-viewed {
+    @apply badge bg-purple-100 text-purple-700;
+  }
+  
+  .badge-paid {
+    @apply badge bg-success-50 text-success-700;
+  }
+  
+  .badge-partially-paid {
+    @apply badge bg-warning-50 text-warning-700;
+  }
+  
+  .badge-overdue {
+    @apply badge bg-error-50 text-error-700;
+  }
+  
+  .badge-cancelled {
+    @apply badge bg-gray-100 text-gray-500;
+  }
+}
+
+/* Utility styles */
+@layer utilities {
+  /* Right-align for numbers (accounting style) */
+  .text-right-nums {
+    @apply text-right tabular-nums;
+  }
+  
+  /* Truncate with ellipsis */
+  .truncate-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
